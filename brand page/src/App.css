@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family:"poppins",sans-serif;
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    max-width:1280px;
+    margin:0 auto;
+    height:72px;
+
+}
+ nav ul{
+    display:flex;
+    list-style: none;
+    gap:30px;
+    align-items:center;
+ }
+ button{
+    margin-top:18px;
+    padding:6px 16px;
+    background-color:red;
+    height:32px;
+    color:white;
+    font-weight:500;
+ }
+.logo-img{
+    margin-top:18px;
+    height:42px;
+    width:auto;
+    display:flex;
+    align-items:left;
+}
+.img{
+    height:42px;
+    width:auto;
+    margin:2px;
+}
+.flip{
+height:32px;
+width:auto;
+}
+.hero-btn
+{
+    display:flex;
+gap:10px;
+}
+.hero{
+    display:flex;
+align-items:center;
+    height:calc(100vh-72px);
+    }
+.hero h1{
+    font-weight:2200;
+    font-size:70px;
+}
